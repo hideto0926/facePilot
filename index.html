@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>フェイスパイロット（FacePilot）― 顔を動かしてよける、宇宙アーケード</title>
+<meta name="description" content="フェイスパイロットは、手を使わずに顔の動きだけで遊べる宇宙のアーケードゲーム。前面カメラが顔の位置を読み取り、目の位置に合わせて奥行きが変わる3Dのトンネルで、隕石やUFOのビームをよけて進みます。">
+<meta name="theme-color" content="#06122B">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="canonical" href="https://hideto0926.github.io/facePilot/">
+<link rel="alternate" hreflang="ja" href="https://hideto0926.github.io/facePilot/">
+<link rel="alternate" hreflang="en" href="https://hideto0926.github.io/facePilot/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="フェイスパイロット ― 顔で操縦する宇宙アーケード">
+<meta property="og:description" content="ボタンも傾きもいらない。顔を動かせば、自機がついてくる。">
+<meta property="og:image" content="https://hideto0926.github.io/facePilot/assets/og_ja.jpg">
+<meta property="og:url" content="https://hideto0926.github.io/facePilot/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css?v=20261206">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module" src="assets/hero.js?v=20261206"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">FacePilot</a>
+    <nav class="site-nav">
+      <a class="hide-sm" href="#features">特長</a>
+      <a class="hide-sm" href="#howto">遊び方</a>
+      <a href="privacy.html">プライバシー</a>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <canvas id="tunnel" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <img class="hero-icon" src="assets/icon.png" alt="フェイスパイロットのアイコン">
+      <div class="kicker">Cosmic Face Pilot</div>
+      <h1>フェイスパイロット</h1>
+      <p class="lead">顔で、操縦する。体ごと、よける。<br>ボタンも傾きもいらない、顔だけで遊ぶ宇宙アーケード。</p>
+      <a class="cta" href="https://apps.apple.com/app/id6843518733">App Store（近日公開）</a>
+      <p class="hint">マウスを動かすと、アプリと同じように奥行きの見え方が変わります</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-title"><div class="kicker">Features</div><h2>顔だけで、宇宙を飛ぶ</h2></div>
+      <div class="features">
+        <div class="feature"><div class="num">01</div><h3>顔で操縦</h3><p>前面カメラが顔の位置を読み取り、自機が3×2のマスを移動します。タップも傾きも不要です。</p></div>
+        <div class="feature"><div class="num">02</div><h3>目に合わせて動く3D</h3><p>目の位置に合わせて見え方が変わり、画面が奥へ続くトンネルの窓のように見えます。</p></div>
+        <div class="feature"><div class="num">03</div><h3>2000mごとに新しい宙域</h3><p>ワープのたびにUFOのビーム、2マスの大岩、曲がるトンネル、狭いゲートが現れます。</p></div>
+        <div class="feature"><div class="num">04</div><h3>3回当たると大爆発</h3><p>ライフは3つ。ときどき流れてくるハートを取ると、1つ戻ります。</p></div>
+        <div class="feature"><div class="num">05</div><h3>Game Centerで競う</h3><p>スコアは進んだ距離だけ。世界のランキングで、どこまで行けるか挑戦できます。</p></div>
+        <div class="feature"><div class="num">06</div><h3>映像は端末の中だけ</h3><p>カメラの映像は顔の位置を調べるためだけに使い、保存も送信もしません。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <div class="wrap">
+      <div class="sec-title"><div class="kicker">Screenshots</div><h2>画面</h2></div>
+      <div class="shots">
+        <img src="assets/ja_01.jpg" alt="顔で、操縦する" loading="lazy">
+        <img src="assets/ja_02.jpg" alt="隕石もビームも、よけろ" loading="lazy">
+        <img src="assets/ja_03.jpg" alt="狭い通路をすり抜けろ" loading="lazy">
+        <img src="assets/ja_04.jpg" alt="ワープで次の宙域へ" loading="lazy">
+        <img src="assets/ja_05.jpg" alt="3回当たると、大爆発" loading="lazy">
+        <img src="assets/ja_06.jpg" alt="進んだ距離が、すべて" loading="lazy">
+        <img src="assets/ja_07.jpg" alt="タッチ不要。顔だけで遊べる" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="sec-title"><div class="kicker">How to play</div><h2>遊び方</h2></div>
+      <ol class="steps">
+        <li>端末を顔の正面に置くか、手に持ちます。画面を見たまま START をタップ</li>
+        <li>スタートしたときの顔の位置が中心。顔を左右・上下に動かして、自機を3×2のマスで動かします</li>
+        <li>隕石・UFOのビーム・ゲートをよけて、できるだけ遠くまで進みましょう。ずれたら右下の照準ボタンで中心を合わせ直せます</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-title"><div class="kicker">FAQ</div><h2>よくある質問</h2></div>
+      <div class="faq">
+        <details><summary>どの端末で遊べますか？</summary><p>iOS 18 以降の iPhone で遊べます。顔の読み取りには Face ID に対応した前面カメラ（TrueDepth カメラ）を使います。対応していない端末では、画面をタップして操作できます。</p></details>
+        <details><summary>お金はかかりますか？</summary><p>無料です。1回飛ぶごとにコインを1枚使い、最初は3枚あります。短い動画広告を見ると3枚もらえます。アプリ内課金はありません。</p></details>
+        <details><summary>カメラの映像はどうなりますか？</summary><p>顔の位置を調べるために端末の中だけで使い、保存も送信もしません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></details>
+        <details><summary>問い合わせ先は？</summary><p><a href="mailto:hideto0926@gmail.com">hideto0926@gmail.com</a> までお送りください。</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>© 2026 HIDEAKI</div>
+    <nav>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="https://hideto0926.github.io/">ほかのアプリ</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
